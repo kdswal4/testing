@@ -1,0 +1,44 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond -->
+  <rect width="800" height="400" fill="#f5f7fa"/>
+  
+  <!-- En-tête -->
+  <rect x="50" y="30" width="700" height="80" rx="10" fill="#2c3e50"/>
+  <text x="400" y="65" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Galerie d'Images</text>
+  
+  <!-- Section formulaire -->
+  <rect x="50" y="130" width="250" height="180" rx="8" fill="white" stroke="#e1e5eb" stroke-width="1"/>
+  <rect x="70" y="150" width="210" height="25" rx="4" fill="#3498db"/>
+  <text x="175" y="167" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Télécharger</text>
+  
+  <!-- Galerie -->
+  <rect x="320" y="130" width="430" height="180" rx="8" fill="white" stroke="#e1e5eb" stroke-width="1"/>
+  
+  <!-- Images dans la galerie -->
+  <rect x="340" y="150" width="120" height="80" rx="6" fill="#3498db"/>
+  <rect x="475" y="150" width="120" height="80" rx="6" fill="#2ecc71"/>
+  <rect x="610" y="150" width="120" height="80" rx="6" fill="#9b59b6"/>
+  
+  <!-- Texte sous les images -->
+  <text x="400" y="250" font-family="Arial" font-size="12" fill="#2c3e50" text-anchor="middle">image1.jpg</text>
+  <text x="535" y="250" font-family="Arial" font-size="12" fill="#2c3e50" text-anchor="middle">image2.png</text>
+  <text x="670" y="250" font-family="Arial" font-size="12" fill="#2c3e50" text-anchor="middle">image3.gif</text>
+  
+  <!-- Indicateur de version -->
+  <rect x="650" y="40" width="120" height="30" rx="15" fill="#9b59b6"/>
+  <text x="710" y="60" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Versions</text>
+  
+  <!-- Statistiques -->
+  <rect x="70" y="250" width="210" height="50" rx="6" fill="#2c3e50"/>
+  <text x="95" y="270" font-family="Arial" font-size="12" fill="white">Images: 6</text>
+  <text x="175" y="270" font-family="Arial" font-size="12" fill="white">Aujourd'hui: 0</text>
+  <text x="245" y="270" font-family="Arial" font-size="12" fill="white">Taille: 14.2MB</text>
+  
+  <!-- Logo Git -->
+  <circle cx="70" y="370" r="20" fill="#f05033"/>
+  <text x="70" y="375" font-family="Arial" font-size="24" fill="white" text-anchor="middle" font-weight="bold">git</text>
+  
+  <!-- Texte workflow -->
+  <text x="400" y="350" font-family="Arial" font-size="16" fill="#2c3e50" text-anchor="middle">Workflow Git/GitHub en 3 versions</text>
+  <text x="400" y="380" font-family="Arial" font-size="14" fill="#7f8c8d" text-anchor="middle">HTML → HTML+CSS → HTML+CSS+JavaScript</text>
+</svg>
