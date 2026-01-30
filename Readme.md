@@ -1,6 +1,8 @@
 Galerie d'Images - Workflow Git
 Projet démo montrant l'évolution d'une page web en 3 versions.
 
+![alt text](img.svg)
+
 📁 Structure
 version1.html : HTML seul
 
