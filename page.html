@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Galerie d'images</title>
+    <link rel="shortcut icon" href="adds/favicon.ico" type="image/x-icon" sizes="180x180">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js" defer></script> -->
+</head>
+<body>
+    <div class="version-indicator">Version 1</div>
+    
+    <header>
+        <h1>Galerie d'images interactive</h1>
+        <p>Version 1</p>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Télécharger une image</h2>
+            <form id="upload-form">
+                <div>
+                    <label for="image-upload">Choisir une image:</label>
+                    <input type="file" id="image-upload" name="image-upload" accept="image/*" required>
+                </div>
+                <div>
+                    <label for="image-name">Nom de l'image (optionnel):</label>
+                    <input type="text" id="image-name" placeholder="Donnez un nom à votre image">
+                </div>
+                <button type="submit">Ajouter à la galerie</button>
+            </form>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="total-images">6</div>
+                    <div class="stat-label">Images totales</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="today-images">0</div>
+                    <div class="stat-label">Ajoutées aujourd'hui</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="total-size">0</div>
+                    <div class="stat-label">Taille totale (MB)</div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 25px; padding: 15px; background-color: #f8f9fa; border-radius: 5px;">
+                <h3 style="color: #2c3e50; margin-bottom: 10px;">Fonctionnalités JavaScript:</h3>
+                <ul style="padding-left: 20px;">
+                    <li>Téléchargement d'images avec prévisualisation</li>
+                    <li>Suppression d'images avec confirmation</li>
+                    <li>Compteurs en temps réel</li>
+                    <li>Notifications visuelles</li>
+                    <li>Stockage local des images</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Galerie d'images</h2>
+            <div style="margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+                <p id="gallery-info">6 images dans la galerie</p>
+                <button id="clear-all-btn" style="background-color: #e74c3c; padding: 8px 16px; font-size: 0.9rem;">
+                    Vider la galerie
+                </button>
+            </div>
+            <div id="image-gallery">
+                <!-- Les images seront ajoutées dynamiquement par JavaScript -->
+            </div>
+        </section>
+    </main>
+    
+    <div id="notification" class="notification"></div>
+    
+    <footer>
+        <p>Projet de démonstration Git/GitHub - Workflow en 3 versions</p>
+        <p>Version actuelle: <strong>HTML + CSS + JavaScript</strong> (Fonctionnalités interactives complètes)</p>
+        <div>
+            <a href="version1.html">Version 1 (HTML)</a> | 
+            <a href="version2.html">Version 2 (HTML+CSS)</a> | 
+            <a href="version3.html">Version 3 (HTML+CSS+JS)</a>
+        </div>
+    </footer>
+
+    
+   
+</body>
+</html>
